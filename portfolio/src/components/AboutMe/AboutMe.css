@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:ital,opsz,wght@0,14..32,900;1,14..32,900&family=Momo+Signature&family=Montserrat:ital,wght@0,900;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+.aboutme-box {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 80px;
+}
+
+.left-section {
+  height: 500px;
+  width: min-content;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 40px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 30px;
+  box-shadow: inset 0 0 100px rgba(255, 255, 255, 0.07);
+  transition: all ease 0.3s;
+}
+
+.left-section:hover {
+  border: 1px solid rgba(255, 255, 255, 0.164);
+}
+
+.photo-box {
+  width: 150px;
+  height: 220px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20%;
+}
+
+.my-location {
+  color: white;
+  font-size: 30px;
+  background: rgba(27, 129, 202, 0.342);
+  color: transparent;
+  background-clip: text;
+  background-size: cover;
+  background-position-y: center;
+  background-image: url('../../assets/nicaraguaShield.png');
+}
+
+.city {
+  font-size: 30px;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.country-span{
+  font-family: "Momo Signature", cursive;
+}
+
+.description-left__section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.aboutme-description {
+  color: white;
+  text-align: center;
+}
+
+.right-section {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: top;
+  gap: 50px;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  border: 1px rgba(255, 255, 255, 0.093) solid;
+  border-radius: 20px;
+  box-shadow: inset 0 0 100px rgba(255, 255, 255, 0.07);
+}
+
+.hero-text {
+  font-size: 4rem;
+  font-weight: 900;
+  text-align: center;
+  line-height: 1.1;
+  padding: 5px;
+  padding-bottom: 0px;
+  background: rgba(255, 255, 255, 0.6 ); /* fallback */
+  color: transparent;
+
+  background-clip: text;
+  background-size: cover;
+  background-position-y: center;
+  background-image: url('../../assets/background-text1.jpg');
+
+  text-transform: uppercase;
+  -webkit-background-clip: text;
+
+  position: relative;
+  z-index: 2;
+}
+
+.academic-record {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+}
+
+.__padding {
+  padding: 0;
+  margin-bottom: 0;
+  text-align: end;
+  font-size: 22px;
+}
+
+.__Stitle {
+  text-align: right;
+}
+
+.academic-cards {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.record-card {
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-content: space-between;
+  width: fit-content;
+  gap: 21px;
+  border-radius: 25px;
+  border: 1px rgba(255, 255, 255, 0.093) solid;
+  box-shadow: inset 0 0 100px rgba(255, 255, 255, 0.07);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.record-img {
+  width: 120px;
+  height: 90px;
+  object-fit: cover;
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  text-align: end;
+  
+}
